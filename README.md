@@ -61,8 +61,8 @@ The trained `.h5` models are too large for GitHub (77 to 90 MB each). Download t
 **Requirements:** Python 3.8+, SQL Server with ODBC Driver 17, and the model files above.
 
 ```bash
-git clone [repository URL]
-cd [repository folder]/app
+git clone https://github.com/Yara-AI-Eng/Crop-Recommendation-and-Plant-Disease-Detection.git
+cd Crop-Recommendation-and-Plant-Disease-Detection/app
 pip install flask flask-sqlalchemy flask-login pyodbc opencv-python tensorflow scikit-learn pandas numpy joblib
 ```
 
